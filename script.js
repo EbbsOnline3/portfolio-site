@@ -8,7 +8,9 @@ navLinks.forEach(link => {
     }else{
       navLinks.forEach(l=>l.classList.remove("active"))
       link.classList.add("active")
-      closeNav()
+      if(window.screen.availWidth < 768){
+        closeNav()
+      }
     }
   })
 })
@@ -23,7 +25,11 @@ window.addEventListener("scroll", ()=>{
     if (scrollPosition >= sectionTop - 150 && scrollPosition < sectionTop + sectionHeight - 150) {
       navLinks.forEach(link => link.classList.remove('active'));
       link.classList.add('active');
-      closeNav()
+      if(window.screen.availWidth < 768){
+        closeNav()
+      }else{
+        openNav()
+      }
     }
   });
 })
@@ -144,7 +150,6 @@ let projectsBooks = [
 ]
 
 const projects = document.querySelector(".projects-container")
-console.log(projects)
 
 projectsBooks.map(project => {
   return (
