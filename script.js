@@ -1,11 +1,6 @@
 const navLinks = document.querySelectorAll(".nav-link")
 const initials = document.querySelector(".initials")
 
-// fa-bars 
-const openMenu = document.querySelector(".fa-bars");
-const closeMenu = document.querySelector(".fa-x");
-const navDiv = document.querySelector(".nav-links-div");
-
 navLinks.forEach(link => {
   link.addEventListener("click", ()=>{
     if(link.classList.contains("active")){
@@ -13,7 +8,7 @@ navLinks.forEach(link => {
     }else{
       navLinks.forEach(l=>l.classList.remove("active"))
       link.classList.add("active")
-      navDiv.style.display = 'none'
+      closeNav()
     }
   })
 })
@@ -28,6 +23,7 @@ window.addEventListener("scroll", ()=>{
     if (scrollPosition >= sectionTop - 150 && scrollPosition < sectionTop + sectionHeight - 150) {
       navLinks.forEach(link => link.classList.remove('active'));
       link.classList.add('active');
+      closeNav()
     }
   });
 })
@@ -274,16 +270,25 @@ function submit(e){
 
 
 // fa-bars 
-
+const openMenu = document.querySelector(".fa-bars");
+const closeMenu = document.querySelector(".fa-x");
+const navDiv = document.querySelector(".nav-links-div");
 closeMenu.style.display = "none"
 
-openMenu.addEventListener("click", ()=>{
+function openNav(){
   navDiv.style.display = "block"
   openMenu.style.display = "none"
   closeMenu.style.display = "block"
-})
-closeMenu.addEventListener("click", ()=>{
+}
+function closeNav(){
   navDiv.style.display = "none"
   openMenu.style.display = "flex"
   closeMenu.style.display = "none"
+}
+
+openMenu.addEventListener("click", ()=>{
+  openNav()
+})
+closeMenu.addEventListener("click", ()=>{
+  closeNav()
 })
