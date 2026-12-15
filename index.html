@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Developer Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="script.js" referrerpolicy="true" defer></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div
+      class="module bg-white-500 w-screen h-dvh dark:bg-black dark:text-white scroll-smooth"
+    >
+      <nav
+        class="bg-blue-600 w-full h-15 flex justify-between items-center sticky top-0 z-20"
+      >
+        <div
+          class="nav-bar flex justify-between items-center gap-20 w-full px-10 max-md:gap-10 max-md:px-2 max-lg:gap-5 max-md:px-5"
+        >
+          <div class="flex justify">
+            <a href="#home" class="text-[20px] uppercase font-bold max-md:grow">EBBSONLINE</a>
+          </div>
+          <div class="nav-links-div md:block hidden scroll-">
+            <ul
+              class="flex justify-between gap-0 text-white font-semibold max-lg:gap-1"
+            >
+              <li>
+                <a href="#home" data-nav-target="home" class="nav-link text-m hover:bg-sky-700 p-5 active">Home</a>
+              </li>
+              <li>
+                <a href="#projects" data-nav-target="projects" class="nav-link text-m hover:bg-sky-700 p-5"
+                  >Projects</a
+                >
+              </li>
+              <li>
+                <a href="#services" data-nav-target="services" class="nav-link text-m hover:bg-sky-700 p-5"
+                  >Services</a
+                >
+              </li>
+              <li>
+                <a href="#contact" data-nav-target="contact" class="nav-link text-m hover:bg-sky-700 p-5"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="max-md:block hidden">res</div>
+          <div class="call-to-action">
+            <a
+              href="#contact"
+              class="bg-sky-500 border-2 px-10 py-2 hover:bg-sky-700 font-bold rounded-full text-white cursor-pointer max-md:text-[0.7rem] max-md:p-2 max-lg:text-[0.7rem] transition-all max-md:w-100% min-[760px]:max-[841px]:text-[.6rem]"
+              >Contact Me</a
+            >
+          </div>
+        </div>
+      </nav>
+
+      <!-- Home section -->
+      <section
+        class="h-dvh bg-[url(/assets/bg.jpg)] bg-no-repeat bg-cover bg-fixed"
+        id="home"
+      >
+        <div class="w-screen flex items-center max-md:flex-col">
+          <div class="w-50% h-dvh flex flex-col justify-center items-center gap-10 p-3 max-md:w-screen">
+            <span class="initials font-bold text-[3rem] leading-0 max-md:text-[1.5rem] max-md:mr-5"></span>
+            <span
+              class="font-black text-[4rem] flex uppercase max-md:text-[3.7rem] max-md:justify-center text-shadow-lg max-md:w-screen max-md:flex-col max-md:leading-15 max-md:justify-end gap-5 max-md:gap-0 text-center min-[760px]:max-[841px]:text-[3rem] min-[60px]:max-[370px]:text-[2rem] min-[60px]:max-[370px]:leading-6"
+              ><span class="flex max-md:flex-end max-md:block">a</span> <span class="text-sky-500 max-md:block">software</span> <span class="text-blue-600">developer</span></span
+            >
+            <div class="flex">
+              <ol
+                class="flex w-80% min-[769px]:max-[841px]:gap-1 gap-5 justify-between items-end font-semibold max-md:flex-wrap max-md:text-[1rem] max-md:gap-2 max-md:justify-evenly max-md:w-screen max-md:px-1 md:flex-wrap"
+              >
+                <li class="bg-zinc-400 px-5 py-2 max-md:p2 max-md:text-[0.7rem] hover:scale-105 transition-all rounded-full">React</li>
+                <li class="bg-zinc-500 px-5 py-2 max-md:p2 max-md:text-[0.7rem] hover:scale-105 transition-all rounded-full">Python</li>
+                <li class="bg-zinc-800 px-5 py-2 max-md:p2 max-md:text-[0.7rem] hover:scale-105 transition-all rounded-full">JavaScript</li>
+                <li class="bg-zinc-600 px-5 py-2 max-md:p2 max-md:text-[0.7rem] hover:scale-105 transition-all rounded-full">SQL</li>
+                <li class="bg-zinc-700 px-5 py-2 max-md:p2 max-md:text-[0.7rem] hover:scale-105 transition-all rounded-full">REST API</li>
+                <li class="bg-zinc-700 px-5 py-2 max-md:p2 max-md:text-[0.7rem] hover:scale-105 transition-all rounded-full">HTML</li>
+                <li class="bg-zinc-500 px-5 py-2 max-md:p2 max-md:text-[0.7rem] hover:scale-105 transition-all rounded-full">CSS</li>
+                <li class="bg-zinc-500 px-5 py-2 max-md:p2 max-md:text-[0.7rem] hover:scale-105 transition-all rounded-full">Tailwind</li>
+                <li class="bg-zinc-500 px-5 py-2 max-md:p2 max-md:text-[0.7rem] hover:scale-105 transition-all rounded-full">Bootstrap</li>
+                <li class="bg-zinc-500 px-5 py-2 max-md:p2 max-md:text-[0.7rem] hover:scale-105 transition-all rounded-full">Flask</li>
+              </ol>
+            </div>
+            <div class="flex gap-30 max-md:flex-col max-md:gap-5">
+              <a
+                href="#projects"
+                class="bg-sky-500 border-1 px-10 py-2 hover:bg-sky-800 font-bold rounded-full text-white cursor-pointer transition-all text-[1.2rem] hover:scale-125 max-md:hover:scale-105"
+                >Explore Projects</a
+              >
+              <a
+                href="#projects" download="/assets/EBENEZER_EKUFUL_CV_SOFTWARE.pdf"
+                class="bg-sky-800 border-1 px-10 py-2 hover:bg-sky-500 font-bold rounded-full text-white cursor-pointer transition-all text-[1.2rem] hover:scale-125 max-md:hover:scale-105"
+                >Download CV</a
+              >
+            </div>
+          </div>
+          <div class="w-40% h-dvh group perspective-[1000px] max-md:hidden flex justify-center items-center min-[750px]:max-[841px]:hidden">
+            <img
+              src="/assets/laptop.png"
+              class="w-md max-md:w-0 h-fit hover:scale-105 transition-all transform-3d group-hover:rotat-y-12 group-hover:rotate-x-3 ease-out duration-500 transition-transform drop-shadow-2xl p-2"
+              alt=""
+            />
+            <!-- mask-b-from-10% mask-b-to-90% mask-auto -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="w-screen flex flex-col" id="projects">
+        <h1
+          class="align-center font-bold text-[4rem] flex justify-center max-md:text-[2rem]"
+        >
+          Individual Projects
+        </h1>
+        <div class="projects-container mb-5 flex gap-3 flex-wrap justify-evenly min-[760px]:max-[841px]:flex-wrap p-2">
+          <!-- inserted via JS -->
+        </div>
+      </section>
+
+      <!-- Services Section  bg-[url(/assets/bg.jpg)] bg-no-repeat bg-cover bg-fixed-->
+       <section id="services" class="w-screen bg-radial-[at_50%_75%] from-emerald-200 via-blue-000 to-oklch(43.8% 0.017 39.3)-900 to-90%">
+        <div class="container w-screen">
+          <h1 class="text-center font-bold text-[4rem] flex justify-center max-md:text-[2rem]">My Services</h1>
+          <div class="w-screen services-container flex p-5 justify-evenly flex-wrap max-md:gap-2 gap-4">
+            <!-- <div class="flex flex-col gap-5 border-1 border-sky-200/40 w-sm rounded-2xl p-2 backdrop-blur-[5px] bg-gradient-to-br from-sky-400/30 via-indigo-500/25 to-fushsia-500/25 shadow-blue-400/30 hover:-translate-y-2 text-[1.2rem] max-md:text-[1rem] transition-all">
+              <div class="flex border-b-2 overflow-hidden border-sky-200/40 border-2 rounded-2xl">
+                <img src="/assets/bg2.png" class="transition-all cursor-alias w-sm h-100% hover:scale-120 rounded-md" alt="programming service">
+              </div>
+              <b class="text-center text-[1.5rem]">Software Development</b>
+              <p>Certified full stack developer in React, TypeScript, and Python</p>
+              <button class="bg-sky-700 py-2 rounded-full cursor-pointer hover:bg-sky-600 transition-all hover:scale-102" type="button">Book Now</button>
+            </div> -->
+
+          </div>
+        </div>
+       </section>
+
+      <!-- Contact Section -->
+      <section
+        class="h-dvh bg-slate-900 bg-no-repeat bg-cover bg-fixed backdrop-blur-[20px] backrop-saturate-150 contact flex flex-col scroll-smooth"
+        id="contact"
+      >
+        <h1 class="flex justify-center font-bold text-[4rem]">Contact Me</h1>
+        <div class="flex justify-center w-screen">
+          <form
+            action="#"
+            class="mb-20 border-2 w-100% border-indigo-300 text-[1.2rem] p-5 shadow-blue-400 flex flex-col justify-center gap-4 max-md:w-100% overflow-hidden backdrop-blur-sm backrop-saturate-50 rounded-md"
+            onSubmit="submit(event)"
+          >
+            <label for="name" class="flex flex-wrap flex-col w-100%"
+              >Full name
+              <input
+                type="text"
+                class="flex w-100% border-1 rounded-md px-5 py-2"
+                id="name"
+                placeholder="Ebenezer Ekuful"
+                required
+              />
+            </label>
+            <label for="email" class="flex flex-wrap flex-col w-100%"
+              >Email
+              <input
+                type="email"
+                id="email"
+                class="flex w-100% border-1 rounded-md px-5 py-2 "
+                placeholder="EbenezerEkuful@gmail.com"
+                required
+              />
+            </label>
+            <label for="message" class="flex flex-wrap flex-col w-100%"
+              >Message
+              <textarea
+                name="message"
+                class="flex w-100% border-1 rounded-md px-5 py-2"
+                id="message"
+                required
+                placeholder="enter message here"
+              ></textarea>
+            </label>
+            <button
+              type="submit"
+              class="bg-sky-500 transition-all px-10 py-2 hover:bg-sky-700 font-bold rounded-full text-white cursor-pointer w-100"
+            >
+              Send
+            </button>
+          </form>
+        </div>
+      </section>
+      
+      <section class="flex justify-between items-center px-5 bottom-0 bg-blue-500 h-fit p-5">
+        <div class=""><a href="#home" class="uppercase font-black text-[1.2rem]">Ebbsonline</a></div>
+        <div class="nav-links-div md:block hidden scroll-">
+            <ul
+              class="flex flex-col justify-between gap-5 text-white font-semibold max-lg:gap-1"
+            >
+              <li>
+                <a href="#home" class="text-m hover:text-sky-700 p-5">Home</a>
+              </li>
+              <li>
+                <a href="#projects" class="text-m hover:text-sky-700 p-5"
+                  >Projects</a
+                >
+              </li>
+              <li>
+                <a href="#services" class="text-m hover:text-sky-700 p-5"
+                  >Services</a
+                >
+              </li>
+              <li>
+                <a href="#contact" class="text-m hover:text-sky-700 p-5"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+        <div class="">&copy; 2026 by EbbsOnline</div>
+      </section>
+    </div>
+
+    
+  </body>
+</html>
+
