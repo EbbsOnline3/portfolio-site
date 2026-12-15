@@ -78,7 +78,7 @@ let projectsBooks = [
   {
     id: 1,
     title:"E-Commerce Store",
-    imagePath: "/projects/p1.png",
+    imagePath: "./projects/p1.png",
     description: "",
     gitUrl: "https://github.com/ebbsonline3/ecommerce-store",
     isFav: false
@@ -86,7 +86,7 @@ let projectsBooks = [
   {
     id: 2,
     title:"E-Commerce Store",
-    imagePath: "/projects/p2.png",
+    imagePath: "./projects/p2.png",
     description: "",
     gitUrl: "https://github.com/ebbsonline3/ecommerce-store",
     isFav: false
@@ -94,7 +94,7 @@ let projectsBooks = [
   {
     id: 3,
     title:"E-Commerce Store",
-    imagePath: "/projects/p3.png",
+    imagePath: "./projects/p3.png",
     description: "",
     gitUrl: "https://github.com/ebbsonline3/ecommerce-store",
     isFav: false
@@ -102,7 +102,7 @@ let projectsBooks = [
   {
     id: 4,
     title:"E-Commerce Store",
-    imagePath: "/projects/p4.png",
+    imagePath: "./projects/p4.png",
     description: "",
     gitUrl: "https://github.com/ebbsonline3/ecommerce-store",
     isFav: false
@@ -110,7 +110,7 @@ let projectsBooks = [
   {
     id: 5,
     title:"E-Commerce Store",
-    imagePath: "/projects/p5.png",
+    imagePath: "./projects/p5.png",
     description: "",
     gitUrl: "https://github.com/ebbsonline3/ecommerce-store",
     isFav: false
@@ -118,7 +118,7 @@ let projectsBooks = [
   {
     id: 6,
     title:"E-Commerce Store",
-    imagePath: "/projects/p6.png",
+    imagePath: "./projects/p6.png",
     description: "",
     gitUrl: "https://github.com/ebbsonline3/ecommerce-store",
     isFav: false
@@ -126,7 +126,7 @@ let projectsBooks = [
   {
     id: 7,
     title:"E-Commerce Store",
-    imagePath: "/projects/p1.png",
+    imagePath: "./projects/p1.png",
     description: "",
     gitUrl: "https://github.com/ebbsonline3/ecommerce-store",
     isFav: false
@@ -134,7 +134,7 @@ let projectsBooks = [
   {
     id: 8,
     title:"E-Commerce Store",
-    imagePath: "/projects/p1.png",
+    imagePath: "./projects/p1.png",
     description: "",
     gitUrl: "https://github.com/ebbsonline3/ecommerce-store",
     isFav: false
@@ -180,42 +180,42 @@ let servicesData = [
   {
     id: 1,
     title: "Web Development",
-    imagePath: "/projects/s1.png",
+    imagePath: "./projects/s1.png",
     isBooked: false,
     description: "Certified full stack developer in React, TypeScript, and Python, with 3+ years experience in building responsive websites and user friendly navigations"
   },
   {
     id: 2,
     title: "Motion Design",
-    imagePath: "/projects/s2.png",
+    imagePath: "./projects/s2.png",
     isBooked: false,
     description: "A designer with 3+ years experience"
   },
   {
     id: 3,
     title: "Web Development",
-    imagePath: "/projects/s1.png",
+    imagePath: "./projects/s1.png",
     isBooked: false,
     description: "Certified full stack developer in React, TypeScript, and Python, with 3+ years experience in building responsive websites and user friendly navigations"
   },
   {
     id: 4,
     title: "Motion Design",
-    imagePath: "/projects/s2.png",
+    imagePath: "./projects/s2.png",
     isBooked: false,
     description: "A designer with 3+ years experience"
   },
   {
     id: 5,
     title: "Web Development",
-    imagePath: "/projects/s1.png",
+    imagePath: "./projects/s1.png",
     isBooked: false,
     description: "Certified full stack developer in React, TypeScript, and Python, with 3+ years experience in building responsive websites and user friendly navigations"
   },
   {
     id: 6,
     title: "Motion Design",
-    imagePath: "/projects/s2.png",
+    imagePath: "./projects/s2.png",
     isBooked: false,
     description: "A designer with 3+ years experience"
   },
