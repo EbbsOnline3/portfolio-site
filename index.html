@@ -7,13 +7,14 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <script src="script.js" referrerpolicy="true" defer></script>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
   </head>
   <body>
     <div
       class="module bg-white-500 w-screen h-dvh dark:bg-black dark:text-white scroll-smooth"
     >
       <nav
-        class="bg-blue-600 w-full h-15 flex justify-between items-center sticky top-0 z-20"
+        class="bg-blue-600 w-full h-15 flex justify-between items-center fixed top-0 z-20 max-md:flex-col"
       >
         <div
           class="nav-bar flex justify-between items-center gap-20 w-full px-10 max-md:gap-10 max-md:px-2 max-lg:gap-5 max-md:px-5"
@@ -21,31 +22,34 @@
           <div class="flex justify">
             <a href="#home" class="text-[20px] uppercase font-bold max-md:grow">EBBSONLINE</a>
           </div>
-          <div class="nav-links-div md:block hidden scroll-">
+          <div class="nav-links-div max-md:absolute md:block hidden scroll- max-md:flex-col max-md:w-100% max-md:-top-4.5">
             <ul
-              class="flex justify-between gap-0 text-white font-semibold max-lg:gap-1"
+              class="flex justify-between gap-0 text-white font-semibold max-lg:gap-1 max-md:absolute max-md:top-20 max-md:bg-slate-800 max-md:flex-col max-md:w-screen max-md:h-fit max-md:w-screen max-md:gap-0"
             >
-              <li>
-                <a href="#home" data-nav-target="home" class="nav-link text-m hover:bg-sky-700 p-5 active">Home</a>
+              <li class="max-md:w-screen max-md:flex-1">
+                <a href="#home" data-nav-target="home" class="nav-link max-md:p-1 text-m hover:bg-sky-700 p-5 max-md:w-100% max-md:flex max-md:flex-1 active">Home</a>
               </li>
-              <li>
-                <a href="#projects" data-nav-target="projects" class="nav-link text-m hover:bg-sky-700 p-5"
+              <li class="max-md:w-screen max-md:flex-1">
+                <a href="#projects" data-nav-target="projects" class="nav-link max-md:p-1 text-m hover:bg-sky-700 p-5 max-md:w-100% max-md:flex max-md:flex-1"
                   >Projects</a
                 >
               </li>
-              <li>
-                <a href="#services" data-nav-target="services" class="nav-link text-m hover:bg-sky-700 p-5"
+              <li class="max-md:w-screen max-md:flex-1">
+                <a href="#services" data-nav-target="services" class="nav-link max-md:p-1 text-m hover:bg-sky-700 p-5 max-md:w-100% max-md:flex max-md:flex-1"
                   >Services</a
                 >
               </li>
-              <li>
-                <a href="#contact" data-nav-target="contact" class="nav-link text-m hover:bg-sky-700 p-5"
+              <li class="max-md:w-screen max-md:flex-1">
+                <a href="#contact" data-nav-target="contact" class="nav-link max-md:p-1 text-m hover:bg-sky-700 p-5 max-md:w-100% max-md:flex max-md:flex-1"
                   >Contact</a
                 >
               </li>
             </ul>
           </div>
-          <div class="max-md:block hidden">res</div>
+          <div class="max-md:block hidden">
+            <i class="fa fa-bars cursor-pointer"></i>
+            <i class="fa fa-x cursor-pointer hidden"></i>
+          </div>
           <div class="call-to-action">
             <a
               href="#contact"
@@ -58,10 +62,10 @@
 
       <!-- Home section -->
       <section
-        class="h-dvh bg-[url(/assets/bg.jpg)] bg-no-repeat bg-cover bg-fixed"
+        class="h-dvh bg-[url(/assets/bg.png)] bg-no-repeat bg-cover bg-fixed"
         id="home"
       >
-        <div class="w-screen flex items-center max-md:flex-col">
+        <div class="w-screen flex items-center max-md:flex-col backdrop-blur-sm">
           <div class="w-50% h-dvh flex flex-col justify-center items-center gap-10 p-3 max-md:w-screen">
             <span class="initials font-bold text-[3rem] leading-0 max-md:text-[1.5rem] max-md:mr-5"></span>
             <span

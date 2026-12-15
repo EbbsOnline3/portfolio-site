@@ -242,3 +242,21 @@ function submit(e){
   
 }
 
+
+
+// fa-bars 
+const openMenu = document.querySelector(".fa-bars");
+const closeMenu = document.querySelector(".fa-x");
+const navDiv = document.querySelector(".nav-links-div");
+closeMenu.style.display = "none"
+
+openMenu.addEventListener("click", ()=>{
+  navDiv.style.display = "block"
+  openMenu.style.display = "none"
+  closeMenu.style.display = "block"
+})
+closeMenu.addEventListener("click", ()=>{
+  navDiv.style.display = "none"
+  openMenu.style.display = "flex"
+  closeMenu.style.display = "none"
+})
