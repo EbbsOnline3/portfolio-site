@@ -1,6 +1,11 @@
 const navLinks = document.querySelectorAll(".nav-link")
 const initials = document.querySelector(".initials")
 
+// fa-bars 
+const openMenu = document.querySelector(".fa-bars");
+const closeMenu = document.querySelector(".fa-x");
+const navDiv = document.querySelector(".nav-links-div");
+
 navLinks.forEach(link => {
   link.addEventListener("click", ()=>{
     if(link.classList.contains("active")){
@@ -8,6 +13,7 @@ navLinks.forEach(link => {
     }else{
       navLinks.forEach(l=>l.classList.remove("active"))
       link.classList.add("active")
+      navDiv.style.display = 'none'
     }
   })
 })
@@ -268,9 +274,7 @@ function submit(e){
 
 
 // fa-bars 
-const openMenu = document.querySelector(".fa-bars");
-const closeMenu = document.querySelector(".fa-x");
-const navDiv = document.querySelector(".nav-links-div");
+
 closeMenu.style.display = "none"
 
 openMenu.addEventListener("click", ()=>{
