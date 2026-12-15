@@ -5,13 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Personal Developer Portfolio</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <script src="script.js" referrerpolicy="true" defer></script>
-    <link rel="stylesheet" href="style.css" />
+    <script src="./script.js" referrerpolicy="true" defer></script>
+    <link rel="stylesheet" href="./style.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
   </head>
   <body>
     <div
-      class="module bg-white-500 w-screen h-dvh dark:bg-black dark:text-white scroll-smooth"
+    class="module bg-white-500 w-screen h-dvh dark:bg-black dark:text-white scroll-smooth"
     >
       <nav
         class="bg-blue-600 w-full h-15 flex justify-between items-center fixed top-0 z-20 max-md:flex-col"
@@ -92,11 +92,13 @@
               <a
                 href="#projects"
                 class="bg-sky-500 border-1 px-10 py-2 hover:bg-sky-800 font-bold rounded-full text-white cursor-pointer transition-all text-[1.2rem] hover:scale-125 max-md:hover:scale-105"
+                aria-label="explore projects"
                 >Explore Projects</a
               >
               <a
-                href="#projects" download="./assets/EBENEZER_EKUFUL_CV_SOFTWARE.pdf"
+                href="./assets/EBENEZER_EKUFUL_CV_SOFTWARE.pdf" download
                 class="bg-sky-800 border-1 px-10 py-2 hover:bg-sky-500 font-bold rounded-full text-white cursor-pointer transition-all text-[1.2rem] hover:scale-125 max-md:hover:scale-105"
+                aria-label="download cv"
                 >Download CV</a
               >
             </div>
@@ -148,7 +150,7 @@
         id="contact"
       >
         <h1 class="flex justify-center font-bold text-[4rem]">Contact Me</h1>
-        <div class="flex justify-center w-screen">
+        <div class="flex justify-center w-screen max-md:w-90%">
           <form
             action="#"
             class="mb-20 border-2 w-100% border-indigo-300 text-[1.2rem] p-5 shadow-blue-400 flex flex-col justify-center gap-4 max-md:w-100% overflow-hidden backdrop-blur-sm backrop-saturate-50 rounded-md"
@@ -195,7 +197,10 @@
       </section>
       
       <section class="flex justify-between items-center px-5 bottom-0 bg-blue-500 h-fit p-5">
-        <div class=""><a href="#home" class="uppercase font-black text-[1.2rem]">Ebbsonline</a></div>
+        <div class="flex flex-col justify-between">
+          <a href="#home" class="uppercase cursor-pointer font-black text-[1.2rem]"><i class="fa fa-home"></i>Ebbsonline</a>
+          <a href="kwadwoekuful@gmail.com" title="email me" class="font-semibold cursor-pointer text-[1.2rem]" aria-label="email me"><i class="fa fa-envelope"></i> support@gmail.com</a>
+        </div>
         <div class="nav-links-div md:block hidden scroll-">
             <ul
               class="flex flex-col justify-between gap-5 text-white font-semibold max-lg:gap-1"
@@ -222,6 +227,8 @@
           </div>
         <div class="">&copy; 2026 by EbbsOnline</div>
       </section>
+      
+    <p class="notification fixed flex items-center justify-center bottom-0 z-1000 bg-sky-400 text-zinc-800 text-center p-2 text-md"></p>
     </div>
 
     

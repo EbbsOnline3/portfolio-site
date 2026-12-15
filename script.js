@@ -150,6 +150,7 @@ projectsBooks.map(project => {
       <div
       class="w-80 rounded-3xl border-1 border-blue-500 flex flex-col hover:scale-105 transition-all shadow-blue-500 hover:shadow-blue-600 max-md:w-70% max-md:w-50% max-md:text-[15px] max-md:justify-between bg-gradient-to-br from-sky-400/30 via-indigo-500/25 to-fushsia-500/25 p-5"
       id=${project.id}
+      data-id=${project.id}
       >
         <div class="flex w-100% rounded-t-2xl overflow-hidden border-1 border-blue-500">
           <img
@@ -162,7 +163,7 @@ projectsBooks.map(project => {
           <p class="text-2xl font-bold max-md:text-[18px]">${project.title}</p>
           <div class="flex>
             <p class="text-sm">Description: ${project.description}</p>
-            <a class="fa-love" value=${project.isFav}>💗</a>
+            <a class="fa-love" value=${project.isFav}><i id=${project.id} class="fa fa-heart cursor-pointer"></i></a>
           </div>
         </div>
         <a
@@ -173,6 +174,42 @@ projectsBooks.map(project => {
       </div>`)
   )
 })
+
+// fa-heart
+const notification = document.querySelector(".notification")
+const faHeart = document.querySelectorAll(".fa-heart");
+let timeOutId;
+let favBox = []
+
+faHeart.forEach(h => {
+  h.addEventListener("click", ()=>{
+    projectsBooks.forEach(p => {
+      
+      if (parseInt(h.id) === parseInt(p.id)) {
+        p.isFav = !p.isFav
+        h.style.color = p.isFav ? "tomato" : ""
+        notification.style.display = 'flex'
+        if(p.isFav === false){
+          return
+        }
+        notification.innerHTML = `${p.title} added to favourites`
+        favBox.push({
+          p
+        })
+        console.log(favBox)
+        clearTimeout(timeOutId);
+        timeOutId = setTimeout(()=>{
+          notification.textContent = ''
+        }, 2000)
+      }
+    })
+  })
+})
+
+notification.textContent === '' ? notification.style.display="none" : notification.style.display="flex"
+
+
+
 
 
 // Insertion of Services
@@ -205,20 +242,6 @@ let servicesData = [
     isBooked: false,
     description: "A designer with 3+ years experience"
   },
-  {
-    id: 5,
-    title: "Web Development",
-    imagePath: "./projects/s1.png",
-    isBooked: false,
-    description: "Certified full stack developer in React, TypeScript, and Python, with 3+ years experience in building responsive websites and user friendly navigations"
-  },
-  {
-    id: 6,
-    title: "Motion Design",
-    imagePath: "./projects/s2.png",
-    isBooked: false,
-    description: "A designer with 3+ years experience"
-  },
 ]
 
 const services = document.querySelector(".services-container")
@@ -229,7 +252,7 @@ servicesData.map(service => {
         <img src=${service.imagePath} class="transition-all cursor-alias w-sm hover:scale-120 rounded-md" alt="programming service">
       </div>
       <b class="text-center text-[1.5rem]">${service.title} </b>
-      <p>${service.description.length > 12 ? service.description.charAt(1) : service.description } </p>
+      <p>${service.description.length < 12 ? service.description.charAt(1) : service.description } </p>
       <a href="#contact" class="bg-sky-700 py-2 rounded-full cursor-pointer hover:bg-sky-600 transition-all hover:scale-102 text-center">Book Now</a href="">
     </div>
 
