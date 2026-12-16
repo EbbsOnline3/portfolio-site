@@ -87,64 +87,64 @@ let projectsBooks = [
     id: 1,
     title:"E-Commerce Store",
     imagePath: "./projects/p1.png",
-    description: "",
+    description: "A full-stack e-commerce application built with React, Flask, and SQLite with integrated payment gateway like paystack to help in accepting payments",
     gitUrl: "https://github.com/ebbsonline3/ecommerce-store",
     isFav: false
   },
   {
     id: 2,
-    title:"E-Commerce Store",
+    title:"PromptBay",
     imagePath: "./projects/p2.png",
-    description: "",
-    gitUrl: "https://github.com/ebbsonline3/ecommerce-store",
+    description: "A React and TypeScript prompt-building studio with an Express API, SQLite persistence, and AI-powered story and image generation.",
+    gitUrl: "https://github.com/EbbsOnline3/PromptBay",
     isFav: false
   },
   {
     id: 3,
-    title:"E-Commerce Store",
+    title:"Bingo Letters",
     imagePath: "./projects/p3.png",
-    description: "",
-    gitUrl: "https://github.com/ebbsonline3/ecommerce-store",
+    description: "A fully responsive game app built with react and python to help facilitate learning of words",
+    gitUrl: "https://github.com/EbbsOnline3/BingoGame.git",
     isFav: false
   },
   {
     id: 4,
     title:"E-Commerce Store",
     imagePath: "./projects/p4.png",
-    description: "",
-    gitUrl: "https://github.com/ebbsonline3/ecommerce-store",
+    description: "A full stack web store built with react and python to aid startups showcase products online and receive money on the go with Paystack",
+    gitUrl: "https://github.com/ebbsonline3/Wen-s-Apparel",
     isFav: false
   },
   {
     id: 5,
-    title:"E-Commerce Store",
+    title:"Mini E-Store",
     imagePath: "./projects/p5.png",
-    description: "",
-    gitUrl: "https://github.com/ebbsonline3/ecommerce-store",
+    description: "A mini e-store project for practicing HTML, CSS, and JavaScript",
+    gitUrl: "https://github.com/EbbsOnline3/The-E-Millenial-E-Commerse-App",
     isFav: false
   },
   {
     id: 6,
-    title:"E-Commerce Store",
+    title:"School System",
     imagePath: "./projects/p6.png",
-    description: "",
-    gitUrl: "https://github.com/ebbsonline3/ecommerce-store",
+    description: "AVI-6_Amalitech-Training-College-MS_ This project is a School Management System (SMS) a web-based platform designed to digitize and streamline the day-to-day operations of a school",
+    gitUrl: "https://github.com/AVI-6/Amalitech-Training-College-MS",
     isFav: false
   },
   {
     id: 7,
-    title:"E-Commerce Store",
+    title:"Task tracker",
     imagePath: "./projects/p1.png",
-    description: "",
-    gitUrl: "https://github.com/ebbsonline3/ecommerce-store",
+    description: "A task tracker demonstrating collaboration between GitHub Copilot CLI and Google Antigravity CLI through Concord. Persist upon refreshing the page",
+    gitUrl: "https://github.com/EbbsOnline3/concord-task-tracker-demo",
     isFav: false
   },
   {
     id: 8,
-    title:"E-Commerce Store",
-    imagePath: "./projects/p1.png",
-    description: "",
-    gitUrl: "https://github.com/ebbsonline3/ecommerce-store",
+    title:"Student Portal",
+    imagePath: "./projects/p8.png",
+    description: "A fully responsive web app created using HTML, CSS, JavaScript and python to allow school keep track of students information",
+    gitUrl: "https://github.com/EbbsOnline3/Student-Portal",
     isFav: false
   },
 ]
@@ -169,14 +169,14 @@ projectsBooks.map(project => {
         <div class="flex flex-col gap-1 p-2 w-100% border-b-1">
           <p class="text-2xl font-bold max-md:text-[18px]">${project.title}</p>
           <div class="flex>
-            <p class="text-sm">Description: ${project.description}</p>
+            <p class="text-sm">${project.description.length > 50 ? project.description.slice(0, 50) + "..." : project.description}</p>
             <a class="fa-love" value=${project.isFav}><i id=${project.id} class="fa fa-heart cursor-pointer"></i></a>
           </div>
         </div>
         <a
           href=${project.gitUrl}
-          class="bg-sky-700 rounded-full m-5 cursor-pointer py-2 font-bold hover:bg-sky-500 flex justify-center transition-all"
-          >View Project</a
+          class="bg-sky-700 rounded-full m-5 cursor-pointer py-2 font-bold hover:bg-sky-500 flex justify-center transition-all flex jusztify-around items-center"
+          >View Project <i class="fa fa-external-link" ></i></a
         >
       </div>`)
   )
